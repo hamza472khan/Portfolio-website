@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamza Khan | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header id="header">
+        <nav class="navbar">
+            <a href="#hero" class="logo"> Hamza Khan</a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO / INTRO -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>Hello, I’m <span>HAMZA KHAN</span></h1>
+            <p>A Frontend Developer - Creating Awesome Websites.</p>
+            <a href="#work" class="btn-primary">View Work</a>
+        </div>
+        <div class="hero-image">
+            <img src="../images/hamza.jpg" alt="hamza">
+        </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="about-section">
+        <h2>About Me</h2>
+        <p>I’m a front-end developer focused on building clean, responsive, and user-friendly web interfaces. I’ve
+            learned HTML, CSS, and Bootstrap, and I’m currently learning JavaScript to bring more interactivity and
+            logic into my projects.<br><br>
+
+            I enjoy turning designs into real, working websites and paying attention to layout, spacing, and
+            responsiveness. My goal is to keep improving my skills, write better code, and build projects that feel
+            smooth and intuitive to use.<br><br>
+
+            I’m actively practicing, building projects, and growing step by step as a developer.</p>
+    </section>
+
+    <!-- WORK / PROJECTS -->
+    <section id="work" class="projects-section">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <!-- Repeat project cards -->
+            <div class="project-card">
+                <!-- <img src="../images/Contact sections (1).png" alt="Project 1"> -->
+                <img src="../images/Screenshot 2025-12-13 083024.png" alt="">
+                <img src="../images/Screenshot 2025-12-10 232645.png" alt="">
+                <div>
+                <h3>Table Layouts / Netflex Pak Clone</h3>
+                <p>Here is the project that i made in smit peshawar in the assignment</p>
+                </div>
+            </div>
+            <!-- Add more -->
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills-section">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>CSS Flex</li>
+            <li>CSS Grid</li>
+            <li>Git/GitHub</li>
+            <li>JavaScript</li>
+            <li>BootStrap</li>
+            <!-- etc -->
+        </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Me</h2>
+        <form action="submit_form.php" method="post">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="4" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2025 Hamza Khan. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
